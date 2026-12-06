@@ -35,10 +35,10 @@ duration, so it is not used.
 The catalyst (block id `create_twilight_forest_compat:torchberry_campfire`) is a campfire-shaped block that only enables the drying fan type while it
 is lit. It does not cook food or produce smoke.
 
-- Placed lit. Water or rain extinguishes it and stops the drying; flint and steel or a
+- Placed lit. Water extinguishes it and stops the drying; flint and steel or a
   fire charge lights it again. Its tool interactions follow vanilla campfires: a lit
   campfire does not consume flint and steel or a fire charge, and a shovel douses it.
-- Crafted from 4 sticks, 4 logs (`#minecraft:logs`) and 1 `twilightforest:torchberries`.
+- Crafted like a vanilla campfire with a torchberry in place of the coal: 3 sticks, 3 logs (`#minecraft:logs`) and 1 `twilightforest:torchberries`.
 - Vanilla campfire collision shape (7/16 high), light level 15, campfire fire damage.
 - The flame is torchberry cream with green edges, and the logs are Twilight Forest canopy
   bark (black with white spots). The block shape is the vanilla campfire. The textures are
