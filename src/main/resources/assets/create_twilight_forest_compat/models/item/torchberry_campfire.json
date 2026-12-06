@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_twilight_forest_compat:item/torchberry_campfire"
+  }
+}
