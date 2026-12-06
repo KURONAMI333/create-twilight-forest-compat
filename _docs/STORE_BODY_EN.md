@@ -30,9 +30,4 @@ All Rights Reserved. Free to include in any modpack, on any platform, monetised 
 Create is made by simibubi and contributors; The Twilight Forest is made by Benimatic and contributors. This is an unofficial add-on, not affiliated with either project.
 
 Bugs and questions: comment on the CurseForge page, or DM [@kuronami333 on X](https://x.com/kuronami333).
-
-<p><img src="https://media.forgecdn.net/attachments/description/1537959/description_a7712950-22d2-40cb-94f6-b8edc51870b9.png" alt="" width="776" height="56"></p>
-
-All Rights Reserved. You may include this mod in any modpack, including monetised ones, without asking or crediting.
-Bugs and questions: comment on the CurseForge page, or DM [@kuronami333 on X](https://x.com/kuronami333).
 Source code: https://github.com/KURONAMI333/create-twilight-forest-compat
